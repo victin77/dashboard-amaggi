@@ -1,0 +1,15 @@
+{
+  "name": "amaggi-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AMAGGI Dashboard (static) served via Node for Railway",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
+
